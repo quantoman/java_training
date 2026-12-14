@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1dd24a5c-5603-4c3f-b078-2167cf225fed" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;aslanchex&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/aslanchex/java_training.git&quot;,
+    &quot;accountId&quot;: &quot;83cb27d0-03bd-4542-8434-b5c59e9db174&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/Main.java" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.000000000092397" />
+      <entry key="S60" value="1.0000550909653771" />
+      <entry key="M2" value="1.0534918907675155" />
+      <entry key="M5" value="5.884886907373107" />
+      <entry key="M10" value="27.48289188311019" />
+      <entry key="M15" value="49.689968160900065" />
+      <entry key="M30" value="99.89898528383303" />
+      <entry key="H1" value="173.72726351650473" />
+      <entry key="H2" value="279.40553859726083" />
+      <entry key="H4" value="389.48015870836485" />
+      <entry key="D1" value="545.7907026998532" />
+      <entry key="W1" value="581.6918474363388" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.2027121082078578E-10" />
+      <entry key="MS500" value="0.011710934388715212" />
+      <entry key="S2" value="0.32896363125725203" />
+      <entry key="S5" value="0.6410016608422578" />
+      <entry key="S10" value="0.800625793265654" />
+      <entry key="S30" value="0.9285597599027337" />
+      <entry key="S60" value="0.963628093891624" />
+      <entry key="M2" value="0.9911886361552223" />
+      <entry key="M5" value="1.644965736275166" />
+      <entry key="M10" value="4.210835876476218" />
+      <entry key="M15" value="7.469970708081906" />
+      <entry key="M30" value="19.60129670640066" />
+      <entry key="H1" value="47.26690937266072" />
+      <entry key="H2" value="91.68239079322582" />
+      <entry key="H4" value="138.36367500091245" />
+      <entry key="D1" value="204.27787553988944" />
+      <entry key="W1" value="219.35327472578257" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="6.632903213940702E-5" />
+      <entry key="MS500" value="0.14722517937889057" />
+      <entry key="S2" value="0.8053827472634986" />
+      <entry key="S5" value="1.3366019032746268" />
+      <entry key="S10" value="1.623564234592954" />
+      <entry key="S30" value="1.862761412258804" />
+      <entry key="S60" value="1.9298440259109728" />
+      <entry key="M2" value="2.0273776283694076" />
+      <entry key="M5" value="7.518883192721101" />
+      <entry key="M10" value="31.679606028934476" />
+      <entry key="M15" value="57.14225987527458" />
+      <entry key="M30" value="119.47243594103116" />
+      <entry key="H1" value="220.95436069352633" />
+      <entry key="H2" value="371.0458173451287" />
+      <entry key="H4" value="527.8109694768023" />
+      <entry key="D1" value="750.0603343331802" />
+      <entry key="W1" value="801.0438545799451" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mpsi81A25dLohzEKBLJTcG3Pxy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.Module_2.Main.executor": "Debug",
+    "Downloaded.Files.Path.Enabled": "false",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/PC/IdeaProjects/Java trainee/src/Module_2",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/PC/IdeaProjects/Java trainee/src/Main.java"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="Module_2" />
+      <recent name="" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\PC\IdeaProjects\Java trainee\src\Module_2" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\PC\IdeaProjects\Java trainee\src" />
+      <recent name="C:\Users\PC\IdeaProjects\Java trainee" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Module_1.Main" />
+      <module name="Java trainee" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Module_2.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Module_2.Main" />
+      <module name="Java trainee" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Module_2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="Java trainee" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="Java trainee" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Module_2.Main" />
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1dd24a5c-5603-4c3f-b078-2167cf225fed" name="Changes" comment="" />
+      <created>1796058969540</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796058969540</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint type="java-exception">
+          <properties class="java.lang.IllegalArgumentException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

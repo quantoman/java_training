@@ -5,13 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1dd24a5c-5603-4c3f-b078-2167cf225fed" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/Module_3/Proxy/Displayable.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Module_3/Proxy/Image.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Module_3/Proxy/ImageProxy.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Module_3/Proxy/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Module_3/Decorator/Character.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Module_3/Decorator/CharacterDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Module_3/Decorator/FireDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Module_3/Decorator/FlyDecorator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Module_3/Decorator/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Module_3/Decorator/Playable.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module_3/Strategy/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module_3/Strategy/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module_3/Strategy/TravelStrategies/AviasalesFlightStrategy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module_3/Strategy/TravelStrategies/AviasalesFlightStrategy.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,8 +21,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -43,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000000223346" />
-      <entry key="MS500" value="1.011743452308474" />
-      <entry key="S2" value="1.3367489880349663" />
-      <entry key="S5" value="1.787024520407444" />
-      <entry key="S10" value="2.2887719850998174" />
-      <entry key="S30" value="4.069098298916504" />
-      <entry key="S60" value="6.276486141265666" />
-      <entry key="M2" value="9.094073689447663" />
-      <entry key="M5" value="15.57026098206118" />
-      <entry key="M10" value="25.26645565693807" />
-      <entry key="M15" value="32.63792792526951" />
-      <entry key="M30" value="50.72441037784032" />
-      <entry key="H1" value="89.78494190558104" />
-      <entry key="H2" value="183.60956232251638" />
-      <entry key="H4" value="349.42652229865143" />
-      <entry key="D1" value="736.8836351060903" />
-      <entry key="W1" value="854.2234077984336" />
+      <entry key="MS100" value="3.2001414080374107E-165" />
+      <entry key="MS500" value="1.2619258415682298E-33" />
+      <entry key="S2" value="5.960167411974723E-9" />
+      <entry key="S5" value="5.131088526124066E-4" />
+      <entry key="S10" value="0.023393266226805168" />
+      <entry key="S30" value="0.5981343477785013" />
+      <entry key="S60" value="2.107791306635324" />
+      <entry key="M2" value="5.012277558229587" />
+      <entry key="M5" value="13.688207924367433" />
+      <entry key="M10" value="24.242115938111553" />
+      <entry key="M15" value="31.75836262449028" />
+      <entry key="M30" value="50.47309358829988" />
+      <entry key="H1" value="87.89478380519633" />
+      <entry key="H2" value="175.9073139615748" />
+      <entry key="H4" value="341.50304741897975" />
+      <entry key="D1" value="764.1311689838526" />
+      <entry key="W1" value="898.7512681448396" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.2752395867786984E-89" />
-      <entry key="MS500" value="2.0097371494817042E-18" />
-      <entry key="S2" value="4.217608486538368E-5" />
-      <entry key="S5" value="0.02451276386420001" />
-      <entry key="S10" value="0.23109469304346406" />
-      <entry key="S30" value="1.279458382981046" />
-      <entry key="S60" value="2.5752060589421717" />
-      <entry key="M2" value="4.669325611799939" />
-      <entry key="M5" value="9.679570991270515" />
-      <entry key="M10" value="16.048629696116443" />
-      <entry key="M15" value="20.755609505385756" />
-      <entry key="M30" value="32.0251527551684" />
-      <entry key="H1" value="51.46678943210403" />
-      <entry key="H2" value="90.09971755530292" />
-      <entry key="H4" value="155.87250265220936" />
-      <entry key="D1" value="310.26345702790405" />
-      <entry key="W1" value="357.26716923661496" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000000193" />
+      <entry key="S5" value="1.0000043000751542" />
+      <entry key="S10" value="1.0031000627332896" />
+      <entry key="S30" value="1.369233068045455" />
+      <entry key="S60" value="2.4865151989589025" />
+      <entry key="M2" value="4.488442304726881" />
+      <entry key="M5" value="9.30203745195597" />
+      <entry key="M10" value="14.48639703622641" />
+      <entry key="M15" value="18.25604453957499" />
+      <entry key="M30" value="28.635446487467036" />
+      <entry key="H1" value="48.66976740838841" />
+      <entry key="H2" value="87.94081667310414" />
+      <entry key="H4" value="155.94863550085813" />
+      <entry key="D1" value="326.52320207472314" />
+      <entry key="W1" value="380.81454121968784" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.008200911590805347" />
-      <entry key="MS500" value="0.3832977096522181" />
-      <entry key="S2" value="0.9534006639064996" />
-      <entry key="S5" value="1.541501270442007" />
-      <entry key="S10" value="2.312992767376588" />
-      <entry key="S30" value="5.1762245527592485" />
-      <entry key="S60" value="8.70590077569074" />
-      <entry key="M2" value="13.654295071869548" />
-      <entry key="M5" value="25.18003153905423" />
-      <entry key="M10" value="41.263033122241154" />
-      <entry key="M15" value="53.34976433798276" />
-      <entry key="M30" value="82.71514255326215" />
-      <entry key="H1" value="141.22098417617653" />
-      <entry key="H2" value="273.67798364670307" />
-      <entry key="H4" value="505.26858336628936" />
-      <entry key="D1" value="1047.135973284493" />
-      <entry key="W1" value="1211.488721957117" />
+      <entry key="MS100" value="0.017948411796828663" />
+      <entry key="MS500" value="0.44751253546398617" />
+      <entry key="S2" value="0.8179020619988527" />
+      <entry key="S5" value="0.9231580291768625" />
+      <entry key="S10" value="0.9844710183437159" />
+      <entry key="S30" value="1.9311852259818276" />
+      <entry key="S60" value="4.549330300691751" />
+      <entry key="M2" value="9.447148637811551" />
+      <entry key="M5" value="22.91210063097807" />
+      <entry key="M10" value="38.64973886827123" />
+      <entry key="M15" value="49.94431478462798" />
+      <entry key="M30" value="79.05566527379821" />
+      <entry key="H1" value="136.523651791801" />
+      <entry key="H2" value="263.81226007972924" />
+      <entry key="H4" value="497.41895537723235" />
+      <entry key="D1" value="1090.642355215327" />
+      <entry key="W1" value="1279.5637885444262" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -119,6 +119,7 @@
     "Application.Module_2.Main.executor": "Debug",
     "Application.Module_3.Builder.Main.executor": "Run",
     "Application.Module_3.Chain_of_responsibility.Main.executor": "Run",
+    "Application.Module_3.Decorator.Main.executor": "Run",
     "Application.Module_3.Proxy.Main.executor": "Run",
     "Application.Module_3.Strategy.Main.executor": "Run",
     "Application.Module_4.Main.executor": "Run",

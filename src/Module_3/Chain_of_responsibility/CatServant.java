@@ -1,11 +1,17 @@
 package Module_3.Chain_of_responsibility;
 
-import Module_3.Chain_of_responsibility.Duty.FeedDuty;
+public abstract class CatServant {
+    private CatServant nextStep;
 
-public class CatServant {
-    FeedDuty firstStep;
+    public void setNextStep(CatServant nextStep) {
+        this.nextStep = nextStep;
+    }
 
     public Cat serve(Cat cat) {
+        if (nextStep != null) {
+            return nextStep.serve(cat);
+        }
+
         return cat;
-    };
+    }
 }

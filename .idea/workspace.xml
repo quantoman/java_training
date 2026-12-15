@@ -5,13 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1dd24a5c-5603-4c3f-b078-2167cf225fed" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/Module_4/Computer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Module_4/ComputerBuilder.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/CatServant.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/CatServant.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/Duty/CleanLitterDuty.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/Duty/CleanLitterDuty.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/Duty/FeedDuty.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/Duty/FeedDuty.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/Duty/PetDuty.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/Duty/PetDuty.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Module_3/Chain_of_responsibility/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -42,61 +39,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000564461991404" />
-      <entry key="S5" value="1.0476779020712834" />
-      <entry key="S10" value="1.5338513702075134" />
-      <entry key="S30" value="5.07611860413712" />
-      <entry key="S60" value="8.620851907125465" />
-      <entry key="M2" value="11.927931718016929" />
-      <entry key="M5" value="18.439306200961607" />
-      <entry key="M10" value="28.637808498305553" />
-      <entry key="M15" value="37.47734177183007" />
-      <entry key="M30" value="62.35003729295789" />
-      <entry key="H1" value="118.0737724294473" />
-      <entry key="H2" value="230.44711112223598" />
-      <entry key="H4" value="383.3015124787467" />
-      <entry key="D1" value="656.7206378969279" />
-      <entry key="W1" value="728.1352085696744" />
+      <entry key="MS100" value="3.219027118564609E-8" />
+      <entry key="MS500" value="0.055186114100681555" />
+      <entry key="S2" value="0.8150881924143861" />
+      <entry key="S5" value="1.3966828836887204" />
+      <entry key="S10" value="1.6713889789731076" />
+      <entry key="S30" value="1.9216333442672118" />
+      <entry key="S60" value="2.15167588963923" />
+      <entry key="M2" value="2.7331046585435996" />
+      <entry key="M5" value="6.021755319342604" />
+      <entry key="M10" value="14.721389175867536" />
+      <entry key="M15" value="23.683461822433998" />
+      <entry key="M30" value="47.4497718873891" />
+      <entry key="H1" value="95.45649230915765" />
+      <entry key="H2" value="200.09247618064117" />
+      <entry key="H4" value="363.7563240001707" />
+      <entry key="D1" value="700.5205869834737" />
+      <entry key="W1" value="795.6035969215613" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.8012334498097058E-181" />
-      <entry key="MS500" value="7.09764053937379E-37" />
-      <entry key="S2" value="9.178643458889526E-10" />
-      <entry key="S5" value="2.4272326201561304E-4" />
-      <entry key="S10" value="0.015579578364500623" />
-      <entry key="S30" value="0.24976500230063015" />
-      <entry key="S60" value="0.5052848528970765" />
-      <entry key="M2" value="0.8763078372109444" />
-      <entry key="M5" value="2.6842042448565673" />
-      <entry key="M10" value="6.119904465026572" />
-      <entry key="M15" value="9.197116301742835" />
-      <entry key="M30" value="18.347773119617884" />
-      <entry key="H1" value="38.80298201940312" />
-      <entry key="H2" value="81.5827094045294" />
-      <entry key="H4" value="141.8945544411494" />
-      <entry key="D1" value="251.86383367671158" />
-      <entry key="W1" value="280.78469689281235" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000001025666761" />
+      <entry key="S2" value="1.039511872108251" />
+      <entry key="S5" value="1.3946113726387983" />
+      <entry key="S10" value="1.8797506867613056" />
+      <entry key="S30" value="2.5489593382523816" />
+      <entry key="S60" value="2.9645012131401502" />
+      <entry key="M2" value="4.113973497140275" />
+      <entry key="M5" value="9.413399546987664" />
+      <entry key="M10" value="16.594694802644" />
+      <entry key="M15" value="21.4372942401118" />
+      <entry key="M30" value="30.86898796647781" />
+      <entry key="H1" value="47.55737549742962" />
+      <entry key="H2" value="85.61766446200308" />
+      <entry key="H4" value="148.25828604084853" />
+      <entry key="D1" value="281.1083422912506" />
+      <entry key="W1" value="319.04616550628066" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.5703818579342118" />
-      <entry key="MS500" value="0.893785162356787" />
-      <entry key="S2" value="0.9723738316893729" />
-      <entry key="S5" value="1.0365543691168955" />
-      <entry key="S10" value="1.5413208737675654" />
-      <entry key="S30" value="5.312442054462015" />
-      <entry key="S60" value="9.113534364326663" />
-      <entry key="M2" value="12.792797691588458" />
-      <entry key="M5" value="21.09802939814665" />
-      <entry key="M10" value="34.720489145489026" />
-      <entry key="M15" value="46.63585868710042" />
-      <entry key="M30" value="80.66140969446543" />
-      <entry key="H1" value="156.84123878897043" />
-      <entry key="H2" value="311.99277854508375" />
-      <entry key="H4" value="525.1632634094652" />
-      <entry key="D1" value="908.5745680383785" />
-      <entry key="W1" value="1008.9183229975374" />
+      <entry key="MS100" value="2.676678569439501E-5" />
+      <entry key="MS500" value="0.15289436778531942" />
+      <entry key="S2" value="1.2739982248704786" />
+      <entry key="S5" value="2.413662788436824" />
+      <entry key="S10" value="3.296626987579264" />
+      <entry key="S30" value="4.357734921184306" />
+      <entry key="S60" value="5.050956201743139" />
+      <entry key="M2" value="6.802460621649618" />
+      <entry key="M5" value="15.387371039286402" />
+      <entry key="M10" value="31.264141622968552" />
+      <entry key="M15" value="45.07108511913531" />
+      <entry key="M30" value="78.277256595804" />
+      <entry key="H1" value="142.97801699702902" />
+      <entry key="H2" value="285.67491734690816" />
+      <entry key="H4" value="511.98229357418325" />
+      <entry key="D1" value="981.6182300266302" />
+      <entry key="W1" value="1114.6480156006005" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -117,6 +114,7 @@
     "Application.Main.executor": "Run",
     "Application.Module_2.Main.executor": "Debug",
     "Application.Module_3.Chain_of_responsibility.Main.executor": "Run",
+    "Application.Module_4.Main.executor": "Run",
     "Downloaded.Files.Path.Enabled": "false",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Repository.Attach.Annotations": "false",
@@ -145,6 +143,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
+      <recent name="Module_4" />
       <recent name="Module_2" />
       <recent name="" />
     </key>
@@ -157,7 +156,7 @@
       <recent name="C:\Users\PC\IdeaProjects\Java trainee" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Module_3.Chain_of_responsibility.Main">
+  <component name="RunManager">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Module_1.Main" />
       <module name="Java trainee" />
@@ -204,8 +203,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Module_3.Chain_of_responsibility.Main" />
         <item itemvalue="Application.Main" />
+        <item itemvalue="Application.Module_3.Chain_of_responsibility.Main" />
         <item itemvalue="Application.Module_2.Main" />
       </list>
     </recent_temporary>

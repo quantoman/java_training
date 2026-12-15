@@ -1,4 +1,4 @@
-package Module_4;
+package Module_3.Builder;
 
 public class Computer {
     private final String productName;

@@ -15,29 +15,30 @@ public class Main {
             System.out.print("Введите номер стратегии от 1 до 5: ");
             int choice = scanner.nextInt(); 
 
-            RingBearer Frodo = new RingBearer("Фродо");
+            RingBearer frodo = new RingBearer("Фродо");
 
-            System.out.println("Хоббит по имени: " + Frodo.getHobbitName() + "\n" + "Выбрана стратегия:\n" );
+            System.out.println("Хоббит по имени: " + frodo.getHobbitName() + "\n" + "Выбрана стратегия:\n" );
 
-            if (choice == 1) {
-                Frodo.setTravelStrategy(new AviasalesFlightStrategy());
+            if (choice < 1 || choice > 5) {
+                throw  new InputMismatchException();
             }
-            else if(choice == 2) { 
-                Frodo.setTravelStrategy(new CybertruckDriveStrategy()); 
-            }
-            else if(choice == 3) { 
-                Frodo.setTravelStrategy(new EagleFlightStrategy()); 
-            }
-            else if(choice == 4) { 
-                Frodo.setTravelStrategy(new RollerSkatingStrategy()); 
-            }
-            else if(choice == 5) { 
-                Frodo.setTravelStrategy(new WalkingStrategy()); 
+
+            switch (choice) {
+                case 1: frodo.setTravelStrategy(new AviasalesFlightStrategy());
+                    break;
+                case 2: frodo.setTravelStrategy(new CybertruckDriveStrategy());
+                    break;
+                case 3: frodo.setTravelStrategy(new EagleFlightStrategy());
+                    break;
+                case 4: frodo.setTravelStrategy(new WalkingStrategy());
+                    break;
+                case 5: frodo.setTravelStrategy(new RollerSkatingStrategy());
+                    break;
             }
             
-            Frodo.goToMountDoom();
+            frodo.goToMountDoom();
         } catch (InputMismatchException e) {
-            System.out.println("Ошибка: нужно ввести целое число!");
+            System.out.println("Ошибка: введите число от 1 до 5!");
         }
     }
 }
